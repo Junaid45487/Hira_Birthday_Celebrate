@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A little birthday surprise for Hira — 17 December.">
+<meta name="theme-color" content="#fff1f4">
+<title>Happy Birthday Hira ✨</title>
+<style>
+:root{--pink:#f7b8c9;--rose:#c94f75;--ink:#49313c;--cream:#fff9f5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 15% 10%,#fff 0 5%,transparent 28%),linear-gradient(145deg,#fff7f2,#ffeaf0 55%,#fff5e9);overflow-x:hidden}.sparkle{position:fixed;pointer-events:none;opacity:.55;color:#d87996;animation:float 7s ease-in-out infinite}@keyframes float{50%{transform:translateY(-22px) rotate(18deg)}}.wrap{max-width:980px;margin:auto;padding:28px 18px 70px}.top{text-align:center;padding:45px 10px 22px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#a65d75}.top h1{font-size:clamp(42px,9vw,82px);line-height:1;margin:18px 0 12px;color:#b7476d;font-weight:500}.top h1 span{font-style:italic;color:#e18aa5}.date{display:inline-block;border:1px solid #e9a9bb;border-radius:30px;padding:9px 20px;font:13px Arial,sans-serif;letter-spacing:.12em;background:#ffffff9c}.intro{max-width:590px;margin:20px auto 0;font-size:18px;line-height:1.7;color:#77515f}.btn{border:0;border-radius:30px;background:#bd4f75;color:white;padding:14px 25px;font:600 14px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 9px 22px #c94f7533;margin-top:22px}.btn:hover{transform:translateY(-2px)}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:760px;margin:36px auto 45px}.polaroid{background:white;padding:12px 12px 18px;box-shadow:0 12px 28px #8b52601c;transform:rotate(var(--r));transition:.25s}.polaroid:hover{transform:rotate(0) translateY(-6px)}.photo{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#f9dce4,#f9efe6);font-size:54px;color:#c96e8b}.polaroid p{text-align:center;margin:13px 0 0;font-style:italic;font-size:17px}.message{max-width:720px;margin:0 auto;background:#ffffffb8;border:1px solid #f2d4dc;border-radius:26px;padding:32px 28px;text-align:center;box-shadow:0 15px 45px #9d617017}.message h2{font-size:34px;color:#b7476d;font-weight:500;margin:0 0 14px}.message p{font-size:18px;line-height:1.8;margin:10px 0}.signature{font-style:italic;color:#b7476d;font-size:20px;margin-top:20px}.gift{font-size:48px;margin:15px}.hidden{display:none}.reveal{animation:pop .65s ease}@keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}footer{text-align:center;margin-top:40px;color:#a46d7d;font:12px Arial,sans-serif;letter-spacing:.1em}.hearts{font-size:19px;letter-spacing:9px;color:#d77b98;margin:20px 0}
+@media(max-width:650px){.gallery{grid-template-columns:1fr 1fr;gap:12px}.photo{height:145px}.polaroid{padding:8px 8px 13px}.polaroid p{font-size:14px}.intro{font-size:16px}.message{padding:27px 18px}.message h2{font-size:29px}}@media(max-width:390px){.gallery{grid-template-columns:1fr 1fr}.photo{height:125px}}
+
+/* Animated opening sequence */
+#opening{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(circle,#fff8fb,#f7c7d6 70%,#d77b99);overflow:hidden;transition:opacity 1s ease,visibility 1s ease}
+#opening.done{opacity:0;visibility:hidden;pointer-events:none}
+.countdown{font:700 clamp(70px,18vw,150px)/1 Arial,sans-serif;color:#a83261;text-shadow:0 8px 24px #fff;animation:countPop .9s ease both}
+@keyframes countPop{0%{opacity:0;transform:scale(.35)}55%{opacity:1;transform:scale(1.15)}100%{transform:scale(1)}}
+.curtain{position:absolute;top:0;bottom:0;width:51%;background:repeating-linear-gradient(90deg,#a92859 0 18px,#c74775 18px 38px,#9d204f 38px 55px);box-shadow:inset 0 0 55px #5d1235;transition:transform 2s cubic-bezier(.7,0,.2,1);z-index:2}
+.curtain.left{left:0;border-right:5px solid #f7d6e1}.curtain.right{right:0;border-left:5px solid #f7d6e1}
+#opening.open .curtain.left{transform:translateX(-102%)}#opening.open .curtain.right{transform:translateX(102%)}
+#dateReveal{position:absolute;z-index:3;text-align:center;color:#a83261;opacity:0;transform:scale(.5);transition:all 1s ease .9s;text-shadow:0 3px 0 white,0 10px 25px #a8326144}
+#dateReveal.show{opacity:1;transform:scale(1)}#dateReveal strong{display:block;font:700 clamp(76px,20vw,160px)/.9 Georgia,serif}#dateReveal span{font:700 clamp(18px,4vw,30px) Arial,sans-serif;letter-spacing:.3em}
+#openingHint{position:absolute;z-index:4;bottom:8%;font:600 12px Arial,sans-serif;letter-spacing:.18em;color:#8d3155;opacity:0;transition:opacity .8s}
+#openingHint.show{opacity:1}
+.balloon{position:absolute;bottom:-150px;z-index:4;width:42px;height:54px;border-radius:50% 50% 45% 45%;animation:rise 5s ease-in forwards;box-shadow:inset -7px -5px 0 #00000012}
+.balloon:after{content:'';position:absolute;left:19px;bottom:-35px;width:1px;height:36px;background:#9a7180}
+@keyframes rise{to{transform:translateY(-120vh) rotate(12deg);opacity:.9}}
+@media(prefers-reduced-motion:reduce){.curtain,.balloon,#opening,#dateReveal{transition:none;animation:none}}
+
+</style>
+</head>
+<body>
+
+<div id="opening" aria-label="Birthday opening animation">
+  <div class="countdown" id="countdown">5</div>
+  <div class="curtain left"></div><div class="curtain right"></div>
+  <div id="dateReveal"><strong>17</strong><span>DECEMBER</span></div>
+  <div id="openingHint">A LITTLE SURPRISE FOR HIRA ♡</div>
+</div>
+
+<div class="sparkle" style="top:12%;left:8%;font-size:25px">✦</div><div class="sparkle" style="top:32%;right:8%;font-size:30px;animation-delay:1s">♡</div><div class="sparkle" style="top:70%;left:5%;font-size:22px;animation-delay:2s">✧</div>
+<main class="wrap">
+<header class="top">
+<div class="eyebrow">A little celebration made just for you</div>
+<h1>Happy Birthday<br><span>Hira</span> ✨</h1>
+<div class="date">17 DECEMBER</div>
+<p class="intro">Today is all about celebrating someone wonderful. May your day be filled with smiles, sweet surprises, and beautiful memories.</p>
+<button class="btn" id="openBtn" type="button">Open your surprise ♡</button>
+</header>
+<section class="gallery" aria-label="Birthday memory cards">
+<article class="polaroid" style="--r:-3deg"><div class="photo">🌷</div><p>Keep smiling</p></article>
+<article class="polaroid" style="--r:2deg"><div class="photo">🎀</div><p>Stay lovely</p></article>
+<article class="polaroid" style="--r:-1deg"><div class="photo">🦋</div><p>Dream big</p></article>
+</section>
+<section class="message" id="surprise">
+<div class="gift">🎁</div><h2>A special wish for Hira</h2>
+<p>May this new year of your life bring you endless happiness, good health, success, and countless reasons to laugh.</p>
+<p>May every little wish in your heart find its way to you. Keep shining, keep growing, and never stop being your beautiful self.</p>
+<div class="hearts">♡ ✧ ♡</div><div class="signature">Wishing you the happiest birthday!</div>
+</section>
+<footer>MADE WITH WARM WISHES · 17 DECEMBER</footer>
+</main>
+
+<script>
+(function(){
+ const stage=document.getElementById('opening'), number=document.getElementById('countdown');
+ const date=document.getElementById('dateReveal'), hint=document.getElementById('openingHint');
+ let n=5;
+ const tick=setInterval(()=>{n--; if(n>0){number.textContent=n;number.style.animation='none';void number.offsetWidth;number.style.animation='';}
+ else {clearInterval(tick);number.style.display='none';stage.classList.add('open');setTimeout(()=>date.classList.add('show'),500);
+ setTimeout(()=>{for(let i=0;i<24;i++){const b=document.createElement('i');b.className='balloon';b.style.left=(Math.random()*96)+'%';b.style.background=['#ef6b9a','#f6b84c','#8cc8d8','#b49adf','#f28a76'][i%5];b.style.animationDelay=(Math.random()*1.8)+'s';b.style.animationDuration=(4+Math.random()*2)+'s';stage.appendChild(b);setTimeout(()=>b.remove(),7500);}hint.classList.add('show');},1700);
+ setTimeout(()=>stage.classList.add('done'),7200);
+ }},1000);
+})();
+</script>
+
+<script>
+document.getElementById('openBtn').addEventListener('click',()=>{const s=document.getElementById('surprise');s.classList.remove('hidden');s.classList.add('reveal');s.scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('openBtn').textContent='Your birthday wish is here ♡';});
+</script>
+</body></html>
